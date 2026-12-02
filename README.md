@@ -2,7 +2,7 @@
 
 These are the programs from the "IoT Internal — All 19 Programs" sheet, for the kit's old Raspberry Pi, which has **Python 2.7 and Python 3.5** and the **legacy Adafruit libraries**.
 
-The code matches the sheet. Every change is marked with a `# FIX:` comment and listed at the bottom of this file. ZigBee theory and viva questions are in [`02_zigbee/THEORY.md`](02_zigbee/THEORY.md).
+The code matches the sheet. Every change is marked with a `# FIX:` comment and listed at the bottom of this file. **Study files:** [`THEORY.md`](THEORY.md) (theory for every experiment plus BLE, LoRa, MQTT vs HTTP, ThingSpeak, Pi OS), [`VIVA_QUESTIONS.md`](VIVA_QUESTIONS.md) (expected questions with full answers), [`CONNECTIONS.md`](CONNECTIONS.md) (sensor wiring to the ETS kit), and [`02_zigbee/THEORY.md`](02_zigbee/THEORY.md) (ZigBee in depth).
 
 ## Before the exam, on the Pi
 
